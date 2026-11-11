@@ -13,6 +13,7 @@ weight = 1
 
 [languages.en.params]
 description = 'Hands-on experimentation, deep technical interest, and a desire to build solutions that matter'
+rss_section = "en/posts"
 
 [languages.it]
 label = 'Italiano'
@@ -22,6 +23,7 @@ weight = 2
 
 [languages.it.params]
 description = 'Sperimentazione pratica, profondo interesse tecnico ed il desiderio di costruire soluzioni che contano'
+rss_section = "it/posts"
 
 [params]
 brand = 'Izbasa Stefan'
@@ -35,7 +37,8 @@ menu = [
 
 github_url = 'https://github.com/ste-t'
 linkedin_url = 'https://linkedin.com/in/ste-t'
-youtube_url = 'https://youtube.com/@ste.t'
+email_url = "mailto:contact@tste.dev"
+rss_icon = true
 
 dark_mode = true
 

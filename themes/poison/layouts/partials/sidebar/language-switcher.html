@@ -1,0 +1,16 @@
+{{ $translations := .AllTranslations }}
+
+{{ if gt (len site.Languages) 1 }}
+<div class="language-switcher">
+  {{ range $translations }}
+  <a
+    href="{{ .RelPermalink }}"
+    hreflang="{{ .Language.Lang }}"
+    lang="{{ .Language.Lang }}"
+    class="{{ if eq .Language.Lang $.Language.Lang }}active{{ end }}"
+  >
+    {{ upper .Language.Lang }}
+  </a>
+  {{ end }}
+</div>
+{{ end }}

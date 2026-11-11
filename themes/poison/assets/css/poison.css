@@ -102,6 +102,45 @@ h1, h2, h3, h4, h5, strong {
     background-color: var(--moon-sun-background-color);
 }
 /* ************************** */
+ /* Language switcher and sidebar controls */
+.sidebar-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.language-switcher {
+    display: flex;
+    align-items: center;
+    gap: 0.6em;
+    margin-left: 1em;
+    font-size: 1em;
+}
+
+.language-switcher a {
+    color: var(--sidebar-p-color);
+    text-decoration: none;
+}
+
+.language-switcher a.active {
+    color: var(--sidebar-a-color);
+    font-weight: bold;
+}
+
+.language-switcher a:hover {
+    color: var(--link-color);
+}
+
+.sidebar-controls .light-dark {
+    margin: 0;
+}
+
+.sidebar-controls .btn-light-dark {
+    margin: 1em;
+    flex-shrink: 0;
+}
+/* ************************** */
 body {
     overflow: hidden;
     height: 100vh;

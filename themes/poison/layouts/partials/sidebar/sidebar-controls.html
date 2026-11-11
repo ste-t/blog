@@ -1,0 +1,15 @@
+<div class="sidebar-controls">
+  <div class="language-switcher">
+    {{ range .AllTranslations }}
+    <a
+      href="{{ .RelPermalink }}"
+      hreflang="{{ .Language.Lang }}"
+      class="{{ if eq .Language.Lang $.Language.Lang }}active{{ end }}"
+    >
+      {{ upper .Language.Lang }}
+    </a>
+    {{ end }}
+  </div>
+
+  {{ partial "light_dark.html" . }}
+</div>
